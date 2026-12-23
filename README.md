@@ -71,7 +71,7 @@ The notebook identifies **Gaussian Naive Bayes** as the best model based on prec
 
 ## Project Structure
 
-Keep the notebook and CSV file in the same directory:
+
 
 ```text
 CreditWise/
@@ -79,38 +79,6 @@ CreditWise/
 ├── loan_approval_data.csv
 └── README.md
 ```
-
-## Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone <your-repository-url>
-cd <repository-folder>
-```
-
-### 2. Create and activate a virtual environment (optional)
-
-**Windows PowerShell:**
-
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-```
-
-### 3. Install dependencies
-
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
-```
-
-### 4. Start Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
-Open `credit_wise.ipynb` and run the cells in order. Make sure `loan_approval_data.csv` is in the same directory as the notebook so that the CSV loading cell can find it.
 
 ## Evaluation Metrics
 
